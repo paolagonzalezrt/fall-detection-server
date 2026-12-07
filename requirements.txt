@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+sqlalchemy
+psycopg[binary]
+python-dotenv
+requests
+streamlit
+pandas
+plotly
+pillow
